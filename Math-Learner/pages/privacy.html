@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chính Sách Bảo Mật - Math Learner</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="website-mode">
+
+    <!-- Website Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="site-logo">
+                <i class="fas fa-shapes"></i> Math Learner
+            </div>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                    <li><a href="play.html" data-i18n="nav_play">Chơi Ngay</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Giới Thiệu</a></li>
+                    <li class="lang-switcher">
+                        <select onchange="changeLang(this.value)" id="lang-select">
+                            <option value="vi">🇻🇳 VI</option>
+                            <option value="en">🇬🇧 EN</option>
+                            <option value="ru">🇷🇺 RU</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="about-hero">
+            <div class="container">
+                <h1 data-i18n="privacy_title">Chính Sách Bảo Mật</h1>
+                <p data-i18n="privacy_hero_p">Cam kết bảo vệ sự riêng tư và an toàn cho trẻ em.</p>
+            </div>
+        </section>
+
+        <section class="container" style="padding: 40px 20px; line-height: 1.8; color: var(--text-color);">
+            <div class="about-card" style="text-align: left; max-width: 900px; margin: 0 auto; padding: 40px;">
+                <h2 data-i18n="privacy_section1_title">1. Thu thập thông tin</h2>
+                <p data-i18n="privacy_section1_desc">Math Learner không thu thập bất kỳ thông tin cá nhân nào từ người
+                    dùng, đặc biệt là trẻ em. Chúng tôi không yêu cầu đăng ký tài khoản hay cung cấp tên, địa chỉ,
+                    email.</p>
+
+                <h2 data-i18n="privacy_section2_title">2. Sử dụng dữ liệu</h2>
+                <p data-i18n="privacy_section2_desc">Mọi dữ liệu về tiến trình học tập hoặc cài đặt ngôn ngữ được lưu
+                    trữ cục bộ trên trình duyệt của bạn (Local Storage) và không được gửi lên bất kỳ máy chủ nào.</p>
+
+                <h2 data-i18n="privacy_section3_title">3. Quảng cáo & Bên thứ ba</h2>
+                <p data-i18n="privacy_section3_desc">Ứng dụng hoàn toàn không có quảng cáo và không tích hợp các bộ theo
+                    dõi từ bên thứ ba nhằm đảm bảo môi trường học tập thuần khiết.</p>
+
+                <h2 data-i18n="privacy_section4_title">4. Liên hệ</h2>
+                <p data-i18n="privacy_section4_desc">Nếu bạn có bất kỳ câu hỏi nào về chính sách này, vui lòng liên hệ
+                    qua email: mylinhxinhxinh3@gmail.com.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Math Learner</h4>
+                    <p data-i18n="footer_desc">Ứng dụng học toán vui nhộn cho bé.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_links">Liên Kết</h4>
+                    <ul>
+                        <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                        <li><a href="play.html" data-i18n="nav_play">Chơi Ngay</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">Giới Thiệu</a></li>
+                        <li><a href="privacy.html" data-i18n="footer_privacy">Chính Sách Bảo Mật</a></li>
+                        <li><a href="terms.html" data-i18n="footer_terms">Điều Khoản</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_contact">Liên Hệ</h4>
+                    <p>Email: mylinhxinhxinh3@gmail.com</p>
+                    <div class="social-links">
+                        <a href="" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                        <a href="" target="_blank"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Math Learner. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

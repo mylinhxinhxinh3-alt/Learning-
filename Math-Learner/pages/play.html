@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chơi Ngay - Math Learner</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Website Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="site-logo">
+                <i class="fas fa-shapes"></i> Math Learner
+            </div>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                    <li><a href="play.html" class="active" data-i18n="nav_play">Chơi Ngay</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Giới Thiệu</a></li>
+                    <li class="lang-switcher">
+                        <select onchange="changeLang(this.value)" id="lang-select">
+                            <option value="vi">🇻🇳 VI</option>
+                            <option value="en">🇬🇧 EN</option>
+                            <option value="ru">🇷🇺 RU</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <div class="play-page-wrapper">
+            <div class="app-container">
+                <!-- App Header (Game Controls) -->
+                <header class="app-header">
+                    <button id="btn-back" class="icon-btn hidden"><i class="fas fa-arrow-left"></i></button>
+                    <div class="logo">Math Learner</div>
+                    <button id="btn-settings" class="icon-btn"><i class="fas fa-cog"></i></button>
+                </header>
+
+                <!-- Main Content Area -->
+                <main id="main-content">
+                    <!-- Screens will be injected here by JavaScript -->
+                </main>
+            </div>
+        </div>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Math Learner</h4>
+                    <p data-i18n="footer_desc">Ứng dụng học toán vui nhộn cho bé.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_links">Liên Kết</h4>
+                    <ul>
+                        <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                        <li><a href="play.html" data-i18n="nav_play">Chơi Ngay</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">Giới Thiệu</a></li>
+                        <li><a href="privacy.html" data-i18n="footer_privacy">Chính Sách Bảo Mật</a></li>
+                        <li><a href="terms.html" data-i18n="footer_terms">Điều Khoản Sử Dụng</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_contact">Liên Hệ</h4>
+                    <p>Email: mylinhxinhxinh3@gmail.com</p>
+                    <div class="social-links">
+                        <a href="" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                        <a href="" target="_blank"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Math Learner. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Title</h2>
+            <p id="modal-message">Message</p>
+            <div class="modal-actions">
+                <!-- Buttons injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>

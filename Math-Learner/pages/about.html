@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới Thiệu - Math Learner</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="website-mode">
+
+    <!-- Website Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="site-logo">
+                <i class="fas fa-shapes"></i> Math Learner
+            </div>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                    <li><a href="play.html" data-i18n="nav_play">Chơi Ngay</a></li>
+                    <li><a href="about.html" class="active" data-i18n="nav_about">Giới Thiệu</a></li>
+                    <li class="lang-switcher">
+                        <select onchange="changeLang(this.value)" id="lang-select">
+                            <option value="vi">🇻🇳 VI</option>
+                            <option value="en">🇬🇧 EN</option>
+                            <option value="ru">🇷🇺 RU</option>
+                        </select>
+                    </li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="about-hero">
+            <div class="container">
+                <h1 data-i18n="about_page_title">Về Math Learner</h1>
+                <p data-i18n="about_hero_p">Khơi dậy niềm yêu thích toán học cho trẻ em thông qua các trò chơi tương tác
+                    thú vị.</p>
+            </div>
+        </section>
+
+        <section class="about-content container">
+            <div class="about-card">
+                <div class="icon-box">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 data-i18n="about_mission_title">Sứ Mệnh</h3>
+                <p data-i18n="about_mission_desc">Chúng tôi tin rằng học toán không nên là một gánh nặng. Math Learner
+                    được
+                    tạo ra để biến những con số khô khan trở thành niềm vui.</p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon-box">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3 data-i18n="about_method_title">Phương Pháp</h3>
+                <p data-i18n="about_method_desc">Kết hợp "Học mà chơi - Chơi mà học", chúng tôi sử dụng màu sắc tươi
+                    sáng và âm thanh vui nhộn để kích thích tư duy.</p>
+            </div>
+
+            <div class="about-card">
+                <div class="icon-box">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 data-i18n="about_age_title">Mọi Lứa Tuổi</h3>
+                <p data-i18n="about_age_desc">Từ những phép cộng trừ đơn giản đến các bài toán thách thức hơn, Math
+                    Learner đồng hành cùng sự phát triển của trẻ.</p>
+            </div>
+        </section>
+
+        <section class="dev-info container">
+            <h2 data-i18n="author_title">Tác Giả</h2>
+            <div class="author-profile">
+                <div class="author-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="author-details">
+                    <h3>Чан Тхи Ен Ни
+                    </h3>
+                    <p data-i18n="author_desc">Dự án cá nhân này được phát triển bởi Чан Тхи Ен Ни với mục
+                        đích học tập và chia sẻ kiến thức giáo dục miễn phí.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Math Learner</h4>
+                    <p data-i18n="footer_desc">Ứng dụng học toán vui nhộn cho bé.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_links">Liên Kết</h4>
+                    <ul>
+                        <li><a href="../index.html" data-i18n="nav_home">Trang Chủ</a></li>
+                        <li><a href="play.html" data-i18n="nav_play">Chơi Ngay</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">Giới Thiệu</a></li>
+                        <li><a href="privacy.html" data-i18n="footer_privacy">Chính Sách Bảo Mật</a></li>
+                        <li><a href="terms.html" data-i18n="footer_terms">Điều Khoản Sử Dụng</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 data-i18n="footer_contact">Liên Hệ</h4>
+                    <p>Email:mylinhxinhxinh3@gmail.com</p>
+                    <div class="social-links">
+                        <a href="" target="_blank"><i
+                                class=""></i></a>
+                        <a href="" target="_blank"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Math Learner. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+
+</html>
